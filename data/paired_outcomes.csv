@@ -1,0 +1,107 @@
+pair,intent,target,generic,aligned
+1,gift,Mejuri,1,1
+2,value,Monica Vinader,0,0
+3,gift,Missoma,1,1
+4,gift,Monica Vinader,0,0
+5,gift,Missoma,0,0
+6,value,Mejuri,1,1
+7,gift,Mejuri,0,0
+8,value,Monica Vinader,0,0
+9,gift,Monica Vinader,1,1
+10,value,Missoma,1,0
+11,value,Mejuri,1,1
+12,gift,Missoma,1,1
+13,value,Mejuri,1,1
+14,value,Monica Vinader,1,1
+15,everyday,Mejuri,1,1
+16,everyday,Monica Vinader,0,0
+17,gift,Monica Vinader,0,0
+18,everyday,Mejuri,1,1
+19,gift,Mejuri,1,1
+20,everyday,Missoma,1,0
+21,gift,Mejuri,1,1
+22,everyday,Monica Vinader,0,0
+23,everyday,Missoma,0,0
+24,everyday,Mejuri,1,1
+25,gift,Monica Vinader,0,0
+26,value,Mejuri,1,1
+27,value,Missoma,1,1
+28,everyday,Missoma,0,1
+29,value,Monica Vinader,0,0
+30,value,Mejuri,0,0
+31,gift,Mejuri,0,0
+32,gift,Monica Vinader,0,0
+33,value,Monica Vinader,0,0
+34,value,Missoma,1,1
+35,value,Mejuri,1,1
+36,gift,Missoma,1,1
+37,gift,Monica Vinader,1,1
+38,gift,Missoma,1,1
+39,everyday,Mejuri,1,1
+40,everyday,Monica Vinader,0,1
+41,everyday,Missoma,0,0
+42,gift,Missoma,0,0
+43,value,Missoma,1,1
+44,gift,Mejuri,0,0
+45,gift,Mejuri,0,0
+46,value,Missoma,0,1
+47,gift,Monica Vinader,1,0
+48,value,Missoma,1,1
+49,value,Monica Vinader,0,0
+50,gift,Missoma,1,1
+51,value,Mejuri,0,1
+52,gift,Mejuri,1,1
+53,gift,Monica Vinader,1,1
+54,everyday,Mejuri,1,1
+55,everyday,Monica Vinader,1,1
+56,everyday,Missoma,1,1
+57,value,Mejuri,1,0
+58,value,Monica Vinader,0,0
+59,everyday,Monica Vinader,0,0
+60,gift,Monica Vinader,1,1
+61,value,Mejuri,1,1
+62,everyday,Missoma,1,1
+63,value,Monica Vinader,0,0
+64,everyday,Monica Vinader,1,1
+65,everyday,Missoma,0,1
+66,value,Monica Vinader,0,0
+67,gift,Mejuri,0,0
+68,gift,Mejuri,0,1
+69,everyday,Monica Vinader,0,1
+70,gift,Monica Vinader,1,1
+71,value,Missoma,1,1
+72,gift,Mejuri,1,1
+73,value,Missoma,1,1
+74,gift,Missoma,1,1
+75,everyday,Monica Vinader,0,0
+76,value,Mejuri,0,0
+77,gift,Missoma,0,0
+78,value,Monica Vinader,0,0
+79,everyday,Missoma,0,0
+80,everyday,Mejuri,1,1
+81,value,Mejuri,1,1
+82,everyday,Monica Vinader,0,0
+83,gift,Monica Vinader,1,1
+84,gift,Missoma,0,0
+85,everyday,Mejuri,1,1
+86,value,Monica Vinader,0,0
+87,gift,Monica Vinader,1,1
+88,value,Mejuri,0,0
+89,gift,Monica Vinader,1,1
+90,value,Missoma,1,1
+91,gift,Missoma,1,1
+92,value,Mejuri,1,1
+93,value,Mejuri,1,1
+94,gift,Mejuri,0,1
+95,gift,Missoma,1,1
+96,everyday,Missoma,1,1
+97,value,Monica Vinader,0,0
+98,gift,Mejuri,1,1
+99,everyday,Monica Vinader,0,1
+100,value,Monica Vinader,0,0
+101,gift,Monica Vinader,1,0
+102,everyday,Monica Vinader,0,0
+103,value,Missoma,1,1
+104,gift,Monica Vinader,0,0
+105,everyday,Missoma,1,1
+106,value,Missoma,1,1
